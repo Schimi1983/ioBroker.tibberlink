@@ -86,6 +86,7 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
 - (Schimi1983) calculator: output states are only written when the value changes (or the last command was not confirmed) instead of every 15 minutes - devices no longer get the same command again and again; the new option "Resend outputs on every run" keeps the old behaviour (#1008)
 - (Schimi1983) fixed FlexCharts error "Cannot read properties of null (reading 'filter')" on adapter start with active calculator channels
 - (Schimi1983) calculator: states of removed channels (or channels moved to another home) are deleted on adapter start
+- (Schimi1983) fewer object database requests: states that exist are remembered, so writing a state no longer checks its object every time (#1007)
 
 ### 7.4.5 (2026-12-04)
 
