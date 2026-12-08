@@ -82,6 +82,7 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
 - (HombachC) calculator: skip channel cleanup and log a warning when CalculatorList is not an array, so a corrupted config cannot delete all channel states
 - (Schimi1983) fewer object database requests: states that exist are remembered, so writing a state no longer checks its object every time (#1007)
 - (Schimi1983) fewer state writes while tomorrow's prices are not published yet: the empty price states are only reset once, not again on every retry
+- (Schimi1983) debug log: the homes answer of the Tibber API is logged without the account owner's name, e-mail, phone and address
 
 ### 7.5.0 (2026-12-05)
 
